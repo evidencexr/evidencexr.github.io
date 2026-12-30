@@ -8,11 +8,15 @@ export function Organizers() {
       <div className="shell">
         <SectionHeading id="organizer-title" title="Organizing Committee" />
         <ul className="organizer-list" role="list">
-          {organizers.map(({ name, affiliation, country, initials, bio }) => (
+          {organizers.map(({ name, affiliation, country, initials, role, bio }) => (
             <li key={name} className="person-row">
               <div className="person-heading">
                 <span className="initials" aria-hidden="true">{initials}</span>
-                <div><h3>{name}</h3><p className="person-affiliation">{affiliation}, {country}</p></div>
+                <div>
+                  <h3>{name}</h3>
+                  <p className="person-affiliation">{affiliation}, {country}</p>
+                  {role && <p className="person-role">{role}</p>}
+                </div>
               </div>
               <p className="person-bio">{bio}</p>
             </li>

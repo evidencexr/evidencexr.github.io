@@ -170,6 +170,7 @@ section:focus, main:focus { outline: none; }
 .person-heading { display: flex; gap: .85rem; align-items: center; }
 .person-row h3 { font-size: 1.13rem; }
 .person-affiliation { font-size: .92rem; color: var(--muted); margin-top: .3rem; line-height: 1.4; }
+.person-role { margin-top: .2rem; color: var(--link); font-size: .875rem; font-weight: 650; line-height: 1.4; }
 .person-bio { max-width: 86ch; font-size: .97rem; color: var(--muted); }
 .initials {
   display: grid; place-items: center; flex: none; width: 2.8rem; height: 2.8rem; border-radius: .48rem;

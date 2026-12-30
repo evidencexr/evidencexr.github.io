@@ -121,17 +121,17 @@ export const dates = {
   "milestones": [
     [
       "Paper Submission",
-      "2027-01-11",
+      "2027-01-25",
       "AoE"
     ],
     [
       "Paper Notification",
-      "2027-02-01",
+      "2027-02-16",
       "AoE"
     ],
     [
       "Camera-Ready Submission",
-      "2027-02-19",
+      "2027-02-28",
       "AoE"
     ],
     [
@@ -278,6 +278,14 @@ export const organizers = [
     "country": "Japan",
     "initials": "YA",
     "bio": "Yutaka Arakawa studies how sensor data can reveal everyday activities and inform systems that support behavior change. He co-leads a Japan–India LOTUS project exploring comprehension and stress in immersive storytelling with biofeedback."
+  },
+  {
+    "name": "Dr. Mohammad Javad Sameri",
+    "affiliation": "KU Leuven",
+    "country": "Belgium",
+    "initials": "JS",
+    "role": "Local Co-Chair",
+    "bio": "Javad Sameri is a postdoctoral researcher in immersive multimedia at the Light & Lighting Laboratory, KU Leuven. His research includes physiological signal analysis in virtual reality."
   },
   {
     "name": "Arjun Mehra",
