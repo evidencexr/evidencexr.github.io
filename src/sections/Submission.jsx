@@ -17,10 +17,7 @@ export default function Submission() {
   return (
     <section id="submission" className="section" aria-labelledby="submission-title" tabIndex={-1}>
       <div className="shell">
-        <div className="section-intro">
-          <SectionHeading id="submission-title" title="Submission Guidelines" />
-          <div className="section-copy">{submission.notice && <p>{submission.notice}</p>}</div>
-        </div>
+        <SectionHeading id="submission-title" title="Submission Guidelines" />
         <div className="submission-layout">
           <div>
             <div className="paper-grid">

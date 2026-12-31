@@ -142,7 +142,6 @@ export const dates = {
 };
 
 export const submission = {
-  "notice": "The page limits, manuscript format, and review process below are provisional and subject to organizer confirmation.",
   "platform": "Submissions are expected to open through HotCRP.",
   "categories": [
     [
